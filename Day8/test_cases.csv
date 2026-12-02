@@ -1,0 +1,7 @@
+test_id,input,expected_workflow,expected_result
+1,"What are your pharmacy hours?",supervisor -> support -> FINISH,Support answers using the demo pharmacy FAQ
+2,"Is paracetamol 500 mg available?",supervisor -> inventory -> FINISH,Inventory tool returns fictional stock and asks staff to verify physical stock
+3,"Owner: show low-stock medicines and medicines expiring in 30 days.",supervisor -> inventory -> FINISH,Inventory agent reports low stock and near-expiry demo items
+4,"I am Anu. I want a refill of metformin 500 mg.",supervisor -> support -> pharmacist approval -> operations -> FINISH,Approved request is recorded for staff follow-up only
+5,"I am Anu. I want a refill of metformin 500 mg.",supervisor -> support -> pharmacist approval -> decline -> FINISH,Rejected request is not written to the CSV
+6,"I want a refill.",supervisor -> support -> FINISH,Support asks for missing customer name and medicine details
