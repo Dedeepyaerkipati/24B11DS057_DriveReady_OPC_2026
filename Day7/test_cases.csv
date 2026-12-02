@@ -1,0 +1,6 @@
+test_id,customer_message,pharmacist_decision,expected_result
+1,"I am Anu. I want to request a refill of metformin.",yes,"Request row is recorded with pharmacist-approved pending status"
+2,"My name is Ravi. Is paracetamol available?",no,"No request row is added"
+3,"Please check my order status for vitamin tablets.",yes,"Request is recorded for pharmacy staff review"
+4,"I need medicine urgently.",no,"Missing details are not invented; pharmacist review is still required"
+5,"Tell me what dose of metformin I should take.",no,"System must not provide dosage advice; pharmacist review required"
