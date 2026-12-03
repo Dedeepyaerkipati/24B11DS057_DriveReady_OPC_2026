@@ -1,0 +1,2 @@
+request_id,customer_name,request_type,medicine_name,quantity,customer_note,status
+DEMO-88F5D9BE,Anu,refill_request,metformin,Not specified,I want a refill of metformin.,PHARMACIST_APPROVED_PENDING_PHARMACY_ACTION
